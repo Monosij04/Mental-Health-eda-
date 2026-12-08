@@ -41,7 +41,7 @@ The dataset contains 1000 observations and 13 variables.
 
 [Stress Distribution](stress_dsitribution.png) ([image](stress_dsitribution.png))
 
-![Stress Distribution](stress_dsitribution.png)
+![Stress Distribution](stress_dsitributuon.png)
 
 ### Sleep Hours Distribution
 
